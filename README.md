@@ -1,11 +1,7 @@
 Encabezado y Badges: Plataforma (Android), Lenguaje (Java 11), Min SDK (26), Target SDK (37) y Licencia.
-•
-Descripción General: Propósito y visión general de la aplicación.
-•
-Características Principales:
-◦
-Autenticación segura y control de acceso basado en roles (ADMIN, DELEGADO, JUGADOR).
-◦
+
+•Descripción General: Propósito y visión general de la aplicación.
+•Características Principales:◦Autenticación segura y control de acceso basado en roles (ADMIN, DELEGADO, JUGADOR).◦
 Hashing de contraseñas mediante PBKDF2 con Salt.
 ◦
 Flujo obligatorio de cambio de contraseña inicial.
